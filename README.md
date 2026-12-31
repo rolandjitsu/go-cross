@@ -2,6 +2,7 @@
 > Cross-compile Go projects with C dependencies for ARM.
 
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/rolandjitsu/go-cross/test.yml?branch=main&style=flat-square)](https://github.com/rolandjitsu/go-cross/actions?query=workflow%3ATest)
+[![Barnacle](https://api.barnacleci.dev/badge/rolandjitsu/go-cross.svg?style=flat-square)](https://app.barnacleci.dev/rolandjitsu/go-cross)
 
 ## Prerequisites
 Install the following tools:
